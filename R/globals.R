@@ -1,0 +1,1 @@
+utils::globalVariables(c("Qn", "l1median", "tukeyChi"))

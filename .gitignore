@@ -1,0 +1,12 @@
+# R files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Outputs / resultados
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+Package: robustPCA
+Type: Package
+Title: Robust methods and algorithms for Principal Component Analysis
+Version: 1.0
+Date: 2022-08-08
+Authors@R: c(person("Holger", "Cevallos-Valdiviezo", role = c("cre","aut"), 
+                    email = "holgceva@espol.edu.ec"),
+             person("Stefan", "Van Aelst", role = "aut", 
+                    email = "stefan.vanaelst@kuleuven.be"))
+Maintainer: Christian Salas-Marquez <cjsalas@espol.edu.ec>
+Description: This package implements robust methods and algorithms for Principal Component Analysis. These robust PCA methods were compared empirically in the paper of Cevallos-Valdiviezo and Van Aelst published in 2019 in Computational Statistics and Data Analysis.
+License: GPL-2
+Encoding: UTF-8
+LazyData: true
+Imports: Rcpp (>= 1.0.8), pcaPP, RcppArmadillo, robustbase
+LinkingTo: Rcpp, RcppArmadillo
+RoxygenNote: 7.2.3
